@@ -42,27 +42,7 @@ Currently focused on developing practical penetration testing skills through pla
 * Dirsearch
 * Kali Linux
 * VMware Workstation
-* Python (Basics)
-
----
-
-## 📖 Currently Learning
-
-* Advanced Web Exploitation Techniques
-* OWASP Top 10
-* API Security Testing
-* Bug Bounty Methodology
-* Active Directory Fundamentals
-* Network Enumeration & Exploitation
-
----
-
-## 🎯 Goals
-
-* Strengthen practical penetration testing experience
-* Contribute to the cybersecurity community
-* Participate in CTFs and security labs
-* Continue developing offensive security skills
+* Python
 
 ---
 
